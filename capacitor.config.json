@@ -1,0 +1,8 @@
+{
+  "appId": "com.yusufsubasi01.parkustasi",
+  "appName": "Park Ustası",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
